@@ -1,0 +1,18 @@
+{
+  "name": "figma-page-to-design-system",
+  "version": "0.1.0",
+  "description": "Generate design tokens, Tailwind config, component scaffolds, and report from a Figma page or mock payload.",
+  "type": "module",
+  "scripts": {
+    "gen": "tsx src/index.ts",
+    "gen:figma": "FIGMA_USE_REAL=1 tsx src/index.ts",
+    "lint": "echo \"No lint configured\""
+  },
+  "dependencies": {
+  },
+  "devDependencies": {
+    "@types/node": "^22.9.0",
+    "tsx": "^4.7.0",
+    "typescript": "^5.6.3"
+  }
+}
